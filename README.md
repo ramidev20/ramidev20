@@ -1,11 +1,14 @@
 <div align="center">
 
 # Ahmed Rami Mellouli
-### Data Engineer — Pipelines, ETL & Data Infrastructure
+### Full-Stack Data Engineer — From Raw Data to Production Pipelines & Apps
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rami-mellouli-131398236/)
-[![Work Email](https://img.shields.io/badge/Work-rami.ahmed.mallouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rami.ahmed.mallouli@gmail.com)
+<br>
+[![Official Email](https://img.shields.io/badge/Official-rami.ahmed.mallouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rami.ahmed.mallouli@gmail.com)
+<br>
 [![Dev Email](https://img.shields.io/badge/Dev-ramidev20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramidev20@gmail.com)
+<br>
 ![Location](https://img.shields.io/badge/Algeria-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
@@ -14,20 +17,18 @@
 
 ## About Me
 
-I'm a Data Engineer with 3+ years of experience designing and maintaining data pipelines, ETL processes, and backend systems that turn raw, large-scale data into something teams can trust and build on.
+I'm a full-stack data engineer — I don't just move and transform data, I build the systems around it: pipelines, APIs, and applications that put that data to work.
 
-Most recently, I built data pipelines for AI-driven healthcare solutions at AZ Care AI — processing large-scale datasets, ensuring data quality, and enabling machine learning teams to work with clean, optimized data. Before that, I spent close to 3 years freelancing across databases, application development, and automation.
+With 3+ years of experience, I've worked across large-scale data pipelines for AI-driven systems — including a stint with AZ Care AI — freelance software projects spanning databases and application development, and end-to-end automation. My focus is on owning the full path from raw data to a working product — not just handing off a clean dataset, but building what runs on it.
 
 - 🔍 Actively looking for my next Data Engineer / Data Platform role
-- 🩺 Most recent role: Data Engineer @ **AZ Care AI** (healthcare AI data pipelines)
+- 🔗 Comfortable owning the full path — ETL, databases, APIs, and the applications built on top
 - 🌱 Deepening my expertise in cloud data infrastructure and big data tools
-- 🛠️ Comfortable across the full stack — from ETL and databases to APIs and application development
 - 📍 Based in Algeria
 
 <br>
 
-<details>
-<summary><h2 style="display:inline">🧰 Tech Stack (click to expand)</h2></summary>
+## Tech Stack
 
 <div align="center">
 
@@ -68,26 +69,12 @@ Most recently, I built data pipelines for AI-driven healthcare solutions at AZ C
 
 </div>
 
-</details>
-
 <br>
 
-<details>
-<summary><h2 style="display:inline">📌 Featured Projects (click to expand)</h2></summary>
-
-<br>
+## Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 📈 [trader-multi](https://github.com/ramidev20/trader-multi)
-
-Algorithmic trading system built on MT5 that executes trades based on liquidity sweeps and candle confirmation logic, with real-time monitoring and automated execution.
-
-`TypeScript` `Automation` `Real-time Systems`
-
-</td>
 <td width="50%" valign="top">
 
 ### 🤟 [sign-education](https://github.com/ramidev20/sign-education)
@@ -97,17 +84,27 @@ AI-powered sign language education platform focused on accessibility, interactiv
 `Flutter` `Supabase` `Accessibility`
 
 </td>
+<td width="50%" valign="top">
+
+### [VR Nyctophobia Therapy](https://github.com/ramidev20/vr-nyctophobia-therapy)
+
+Master's thesis project — a VR application for treating fear of the dark through progressive, controlled exposure therapy.
+
+`Unity` `C#` `VR` `Thesis Project`
+
+</td>
 </tr>
 </table>
 
-</details>
+<div align="center">
+
+🚧 More projects in data science and computer vision — in progress
+
+</div>
 
 <br>
 
-<details>
-<summary><h2 style="display:inline">📊 GitHub Stats (click to expand)</h2></summary>
-
-<br>
+## GitHub Stats
 
 <div align="center">
 
@@ -115,8 +112,6 @@ AI-powered sign language education platform focused on accessibility, interactiv
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramidev20&layout=compact&hide_border=true)
 
 </div>
-
-</details>
 
 <br>
 
