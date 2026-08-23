@@ -4,8 +4,9 @@
 ### Data Engineer — Pipelines, ETL & Data Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rami-mellouli-131398236/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Location](https://img.shields.io/badge/Algeria-000000?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Work Email](https://img.shields.io/badge/Work-rami.ahmed.mallouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rami.ahmed.mallouli@gmail.com)
+[![Dev Email](https://img.shields.io/badge/Dev-ramidev20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramidev20@gmail.com)
+![Location](https://img.shields.io/badge/Algeria-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -25,7 +26,8 @@ Most recently, I built data pipelines for AI-driven healthcare solutions at AZ C
 
 <br>
 
-## Tech Stack
+<details>
+<summary><h2 style="display:inline">🧰 Tech Stack (click to expand)</h2></summary>
 
 <div align="center">
 
@@ -66,9 +68,14 @@ Most recently, I built data pipelines for AI-driven healthcare solutions at AZ C
 
 </div>
 
+</details>
+
 <br>
 
-## Featured Projects
+<details>
+<summary><h2 style="display:inline">📌 Featured Projects (click to expand)</h2></summary>
+
+<br>
 
 <table>
 <tr>
@@ -93,9 +100,14 @@ AI-powered sign language education platform focused on accessibility, interactiv
 </tr>
 </table>
 
+</details>
+
 <br>
 
-## GitHub Stats
+<details>
+<summary><h2 style="display:inline">📊 GitHub Stats (click to expand)</h2></summary>
+
+<br>
 
 <div align="center">
 
@@ -103,6 +115,8 @@ AI-powered sign language education platform focused on accessibility, interactiv
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramidev20&layout=compact&hide_border=true)
 
 </div>
+
+</details>
 
 <br>
 
