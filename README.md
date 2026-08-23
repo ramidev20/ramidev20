@@ -21,10 +21,10 @@ I'm a full-stack data engineer — I don't just move and transform data, I build
 
 With 3+ years of experience, I've worked across large-scale data pipelines for AI-driven systems — including a stint with AZ Care AI — freelance software projects spanning databases and application development, and end-to-end automation. My focus is on owning the full path from raw data to a working product — not just handing off a clean dataset, but building what runs on it.
 
-- 🔍 Actively looking for my next Data Engineer / Data Platform role
-- 🔗 Comfortable owning the full path — ETL, databases, APIs, and the applications built on top
-- 🌱 Deepening my expertise in cloud data infrastructure and big data tools
-- 📍 Based in Algeria
+-  Actively looking for my next Data Engineer / Data Platform role
+-  Comfortable owning the full path — ETL, databases, APIs, and the applications built on top
+-  Deepening my expertise in cloud data infrastructure and big data tools
+-  Based in Algeria
 
 <br>
 
@@ -77,7 +77,7 @@ With 3+ years of experience, I've worked across large-scale data pipelines for A
 <tr>
 <td width="50%" valign="top">
 
-### 🤟 [sign-education](https://github.com/ramidev20/sign-education)
+###  [sign-education](https://github.com/ramidev20/sign-education)
 
 AI-powered sign language education platform focused on accessibility, interactive learning, and inclusive digital communication.
 
@@ -98,7 +98,7 @@ Master's thesis project — a VR application for treating fear of the dark throu
 
 <div align="center">
 
-🚧 More projects in data science and computer vision — in progress
+ More projects in data science and computer vision — in progress
 
 </div>
 
