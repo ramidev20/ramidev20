@@ -3,13 +3,7 @@
 # Ahmed Rami Mellouli
 ### Full-Stack Data Engineer — From Raw Data to Production Pipelines & Apps
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rami-mellouli-131398236/)
-<br>
-[![Official Email](https://img.shields.io/badge/Official-rami.ahmed.mallouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rami.ahmed.mallouli@gmail.com)
-<br>
-[![Dev Email](https://img.shields.io/badge/Dev-ramidev20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramidev20@gmail.com)
-<br>
-![Location](https://img.shields.io/badge/Algeria-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rami-mellouli-131398236/) [![Official Email](https://img.shields.io/badge/Official-rami.ahmed.mallouli%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rami.ahmed.mallouli@gmail.com) [![Dev Email](https://img.shields.io/badge/Dev-ramidev20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramidev20@gmail.com) ![Location](https://img.shields.io/badge/Algeria-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
