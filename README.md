@@ -15,10 +15,10 @@ I'm a full-stack data engineer — I don't just move and transform data, I build
 
 With 3+ years of experience, I've worked across large-scale data pipelines for AI-driven systems — including a stint with AZ Care AI — freelance software projects spanning databases and application development, and end-to-end automation. My focus is on owning the full path from raw data to a working product — not just handing off a clean dataset, but building what runs on it.
 
--  Actively looking for my next Data Engineer / Data Platform role
--  Comfortable owning the full path — ETL, databases, APIs, and the applications built on top
--  Deepening my expertise in cloud data infrastructure and big data tools
--  Based in Algeria
+- Actively looking for my next Data Engineer / Data Platform role
+- Comfortable owning the full path — ETL, databases, APIs, and the applications built on top
+- Deepening my expertise in cloud data infrastructure and big data tools
+- Based in Algeria
 
 <br>
 
@@ -32,6 +32,7 @@ With 3+ years of experience, I've worked across large-scale data pipelines for A
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://shields.io)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
 **Data & Databases**
@@ -39,6 +40,7 @@ With 3+ years of experience, I've worked across large-scale data pipelines for A
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://shields.io)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
@@ -57,7 +59,9 @@ With 3+ years of experience, I've worked across large-scale data pipelines for A
 **Frameworks & Tools**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Expo](https://shields.io)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PyTorch](https://shields.io)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
@@ -71,7 +75,47 @@ With 3+ years of experience, I've worked across large-scale data pipelines for A
 <tr>
 <td width="50%" valign="top">
 
-###  [sign-education](https://github.com/ramidev20/sign-education)
+### [daily-dz](https://github.com/ramidev20/daily-dz)
+
+Full-stack utility & routine tracker featuring automated grocery price ingestion/rollup pipelines, budgeting, and nutrition tracking across 9 languages.
+
+`PostgreSQL` `Redis` `BullMQ` `Express` `Expo`
+
+</td>
+<td width="50%" valign="top">
+
+### [fascia](https://github.com/ramidev20/fascia)
+
+Open-source character animation tool built from scratch in Rust with an AI-native agent workflow, custom tool API, and GPU-accelerated viewport.
+
+`Rust` `wgpu` `egui` `AI Agents`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [medical-image-classifier](https://github.com/ramidev20/medical-image-classifier)
+
+Computer vision pipeline that classifies chest X-rays for pneumonia detection using transfer learning on a fine-tuned ResNet18 model.
+
+`Python` `PyTorch` `scikit-learn` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### [OpenTick](https://github.com) `🚧 Upcoming`
+
+Open-source project in active development — repo launching soon.
+
+`In Progress` `Open Source`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [sign-education](https://github.com/ramidev20/sign-education)
 
 AI-powered sign language education platform focused on accessibility, interactive learning, and inclusive digital communication.
 
@@ -89,12 +133,6 @@ Master's thesis project — a VR application for treating fear of the dark throu
 </td>
 </tr>
 </table>
-
-<div align="center">
-
- More projects in data science and computer vision — in progress
-
-</div>
 
 <br>
 
