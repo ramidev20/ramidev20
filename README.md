@@ -104,7 +104,7 @@ Computer vision pipeline that classifies chest X-rays for pneumonia detection us
 </td>
 <td width="50%" valign="top">
 
-### [OpenTick](https://github.com) `🚧 Upcoming`
+### [OpenTick](https://github.com) 
 
 Open-source project in active development — repo launching soon.
 
@@ -113,24 +113,8 @@ Open-source project in active development — repo launching soon.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-### [sign-education](https://github.com/ramidev20/sign-education)
 
-AI-powered sign language education platform focused on accessibility, interactive learning, and inclusive digital communication.
-
-`Flutter` `Supabase` `Accessibility`
-
-</td>
-<td width="50%" valign="top">
-
-### [VR Nyctophobia Therapy](https://github.com/ramidev20/vr-nyctophobia-therapy)
-
-Master's thesis project — a VR application for treating fear of the dark through progressive, controlled exposure therapy.
-
-`Unity` `C#` `VR` `Thesis Project`
-
-</td>
 </tr>
 </table>
 
